@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Console-OS Virtual Browser</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <header class="title-bar">CONSOLE-OS // VIRTUAL BROWSER</header>
+      <section class="control-panel">
+        <label class="input-group">
+          <span class="label">TARGET URL</span>
+          <input id="urlInput" type="text" spellcheck="false" autocomplete="off" value="https://example.com" />
+        </label>
+        <button id="goButton" type="button">CONNECT</button>
+        <div id="status">STATUS: IDLE // RTT: --</div>
+      </section>
+      <section class="viewport">
+        <canvas id="browserCanvas" width="1280" height="720"></canvas>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

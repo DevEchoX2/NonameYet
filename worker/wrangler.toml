@@ -1,0 +1,6 @@
+name = "virtual-browser-worker"
+main = "src/index.js"
+compatibility_date = "2026-05-27"
+compatibility_flags = ["nodejs_compat"]
+
+browser = { binding = "BROWSER" }
